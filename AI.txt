@@ -64,3 +64,8 @@ https://github.com/anomalyco/opencode - The open source AI coding agent.
 # TEST AI
 #
 https://github.com/promptfoo/promptfoo - is a CLI and library for evaluating and red-teaming LLM-based apps. Stop using trial-and-error... start shipping secure, reliable agents
+
+#
+# Other
+#
+https://github.com/hindsightai/hindsight 
